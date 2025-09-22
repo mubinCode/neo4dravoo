@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: neo4dravoo
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: neo4dravoo
+  data:
+    neo4j:
+      database: neo4j
+
